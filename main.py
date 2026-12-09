@@ -1,7 +1,7 @@
 import os
 import sys
 
-LINE = "hotfix(checkout): revert 4:55 PM \"tiny CSS tweak\" that hid the Pay button for all users"
+LINE = "hotfix(checkout): restore Pay button, hidden since the 4:52 PM \"one-line CSS fix\""
 
 
 def main():
